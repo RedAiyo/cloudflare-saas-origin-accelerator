@@ -1,0 +1,7 @@
+interface:
+  display_name: "Cloudflare SaaS Origin Accelerator"
+  short_description: "Build SaaS fallback-origin acceleration."
+  default_prompt: "Use $cloudflare-saas-origin-accelerator to audit or configure Cloudflare for SaaS fallback-origin acceleration for this service."
+
+policy:
+  allow_implicit_invocation: true
